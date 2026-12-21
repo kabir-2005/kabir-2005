@@ -50,13 +50,8 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Kabir's GitHub stats](//github-readme-stats.vercel.app/api?username=kabir-2005&show_icons=true&theme=tokyonight)
-![Top Langs](//github-readme-stats.vercel.app/api/top-langs/?username=kabir-2005&layout=compact&theme=tokyonight)
-
----
 
 ## 📫 Get in Touch
 
 - Email: [kabirmishrakanha@gmail.com](mailto:kabirmishrakanha@gmail.com)
+- [**portfolio**](https://my-portfolio-nine-kappa-66.vercel.app/)
